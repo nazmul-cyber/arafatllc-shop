@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" width="520" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1410"/>
+      <stop offset="100%" style="stop-color:#2a1f18"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9B5523"/>
+      <stop offset="100%" style="stop-color:#6B3410"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="520" fill="url(#bg)"/>
+  <rect x="40" y="40" width="440" height="440" rx="8" fill="none" stroke="#B8860B" stroke-width="1" opacity="0.3"/>
+  <circle cx="260" cy="270" r="80" fill="#8B4513" stroke="#B8860B" stroke-width="4"/><circle cx="260" cy="270" r="65" fill="#1a1410"/><line x1="260" y1="270" x2="260" y2="220" stroke="#B8860B" stroke-width="3"/><line x1="260" y1="270" x2="295" y2="270" stroke="#F5F0E8" stroke-width="2"/><rect x="220" y="185" width="80" height="20" rx="4" fill="#6B3410"/><rect x="220" y="335" width="80" height="20" rx="4" fill="#6B3410"/>
+  <text x="260" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#F5F0E8" letter-spacing="2">Chronograph</text>
+  <text x="260" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#B8860B" letter-spacing="4">ARAFAT LLC</text>
+</svg>

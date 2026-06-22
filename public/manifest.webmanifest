@@ -1,0 +1,25 @@
+{
+  "name": "Arafat LLC",
+  "short_name": "Arafat",
+  "description": "Premium men's luxury leather accessories. Handcrafted shoes, briefcases, belts, wallets, watches & more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E8",
+  "theme_color": "#1a1410",
+  "lang": "en",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

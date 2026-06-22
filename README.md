@@ -1,123 +1,49 @@
-# Arafat LLC — Luxury Men's Leather Accessories
+# Arafat LLC Shop
 
-Premium e-commerce store for men's luxury leather accessories. Handcrafted quality from Wyoming, USA.
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
+[![Live](https://img.shields.io/badge/live-arafatllc.shop-8B4513?style=flat-square)](https://arafatllc.shop)
+[![Stack](https://img.shields.io/badge/stack-React%20%2B%20Vite%20%2B%20TS-61dafb?style=flat-square)](package.json)
+[![Deploy](https://img.shields.io/badge/deploy-Vercel-000?style=flat-square)](https://vercel.com)
 
-**Live site:** [arafatllc.shop](https://arafatllc.shop)
+Luxury men's leather accessories brand — shoes, wallets, belts, watches, and more.
 
-## Tech Stack
+## Live
 
-- **React 19** + **TypeScript**
-- **Vite** — fast dev server & build
-- **Tailwind CSS v4** — luxury dark leather theme
-- **React Router v7** — client-side routing
-- **Lucide React** — icons
-- **localStorage** — cart & order persistence
+| | URL |
+|---|---|
+| **Production** | [arafatllc.shop](https://arafatllc.shop) |
 
 ## Features
 
-- 17 luxury leather products across 6 categories
-- Shopping cart with localStorage persistence
-- Checkout with Stripe (card), PayPal, and Apple Pay UI
-- Admin panel for order management (`/admin`, password: `arafat2026`)
-- Responsive luxury dark leather design
-- SEO meta tags & robots.txt
-- FAQ page
+- Luxury leather product catalog
+- Product pages with reviews and badges
+- Cart, checkout, and COD support
+- Admin dashboard
+- Premium dark-gold brand theme
 
-## Product Categories
+## Tech Stack
 
-| Category | Products |
-|----------|----------|
-| Shoes | 3 |
-| Briefcase / Money Bag | 3 |
-| Keychain | 2 |
-| Belt | 3 |
-| Wrist Watch | 3 |
-| Wallet | 3 |
+- React 19 + TypeScript + Vite
+- Tailwind CSS
+- Vercel deployment
 
-**Total: 17 products** — Prices range from $89 to $599
-
-## Getting Started
+## Quick Start
 
 ```bash
-# Install dependencies
+cd E:\nazmul-projects\arafatllc
 npm install
-
-# Start dev server
 npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
 ```
-
-## Project Structure
-
-```
-arafatllc/
-├── public/
-│   ├── products/          # Product SVG images (17 files)
-│   ├── favicon.svg
-│   └── robots.txt
-├── src/
-│   ├── components/        # Header, Footer, Layout, ProductCard, PageHero
-│   ├── context/           # CartContext, OrderContext
-│   ├── data/              # products.ts (17 products)
-│   ├── pages/             # All route pages including FAQ
-│   ├── types/             # TypeScript interfaces
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css          # Tailwind theme (Playfair Display + Inter)
-├── index.html             # SEO meta tags
-├── vercel.json            # SPA rewrites
-└── package.json
-```
-
-## Pages
-
-| Route | Page |
-|-------|------|
-| `/` | Home |
-| `/shop` | Shop (with category filters) |
-| `/product/:id` | Product Detail |
-| `/cart` | Shopping Cart |
-| `/checkout` | Checkout |
-| `/about` | About |
-| `/contact` | Contact |
-| `/faq` | FAQ |
-| `/shipping` | Shipping Info |
-| `/returns` | Returns Policy |
-| `/privacy` | Privacy Policy |
-| `/terms` | Terms of Service |
-| `/admin` | Admin Panel |
-
-## Theme Colors
-
-| Color | Hex | Usage |
-|-------|-----|-------|
-| Dark Leather | `#1a1410` | Backgrounds, headers |
-| Cognac | `#8B4513` | Leather accents |
-| Bronze | `#B8860B` | Gold accent, CTAs |
-| Cream | `#F5F0E8` | Text, light backgrounds |
-
-## Deployment
-
-Deploy to Vercel:
 
 ```bash
 npm run build
-vercel --prod
+npx vercel --prod --yes
 ```
 
-The `vercel.json` includes SPA rewrites for client-side routing.
+## Author
 
-## Admin Access
-
-Navigate to `/admin` and enter password: `arafat2026`
-
-Orders are stored in browser localStorage under key `arafatllc_orders`.
+**MD Nazmul Hasan** — [GitHub](https://github.com/nazmul-cyber) · [Portfolio](https://portfolio-eight-red-48.vercel.app)
 
 ## License
 
-© 2026 Arafat LLC. All rights reserved.
+MIT — see [LICENSE](LICENSE).
